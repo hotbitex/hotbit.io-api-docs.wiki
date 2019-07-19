@@ -8,15 +8,15 @@
 ---
 # 中文:
 
-## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/README.md)
+## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info_en)
 
 ## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapi)
 
-##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/rest_api.md)
+##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/restapi)
 ---
 # English:
-## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/readme_en.md)
+## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info_en)
 
 ## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapi_en)
 
-##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/rest_api_en.md)
+##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/restapi_en)
