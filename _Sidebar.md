@@ -15,7 +15,7 @@
 ##  [Rest 接口文档](https://github.com/hotbitex/hotbit.io-api-docs/wiki/Rest-%E6%8E%A5%E5%8F%A3%E6%96%87%E6%A1%A3)
 ---
 # English:
-## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info_en)
+## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info)
 
 ## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapiWebsocket-API-Doc)
 
