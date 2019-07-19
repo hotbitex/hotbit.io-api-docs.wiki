@@ -7,7 +7,7 @@ HOTBIT为用户提供了一整套简单而又强大的开发工具，旨在帮�
 HOTBIT接口是提供服务的基础，开发者在HOTBIT网站创建账号后，可以根据自身需求建立不同权限的API，并利用API进行自动交易或者提现。 
   
 ---
-# 中文版本:
+# 中文:
 
 ## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/README.md)
 
