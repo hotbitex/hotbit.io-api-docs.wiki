@@ -10,7 +10,7 @@
 
 ## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/wiki/%E6%A6%82%E8%A6%81%E8%AF%B4%E6%98%8E)
 
-## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapi)
+## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapiWebsocket-API-Doc)
 
 ##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/restapi)
 ---
