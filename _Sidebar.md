@@ -17,6 +17,6 @@
 # English:
 ## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/readme_en.md)
 
-## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/websocket_api_en.md)
+## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapi_en)
 
 ##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/rest_api_en.md)
