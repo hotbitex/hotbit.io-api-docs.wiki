@@ -1,6 +1,3 @@
-# hotbit.io-api-docs
-Official Documentation for the hotbit.io APIs. https://www.hotbit.io/
-
 # 入门指引    
 
 ## API概述    
