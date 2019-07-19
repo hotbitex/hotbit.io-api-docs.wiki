@@ -8,7 +8,7 @@
 ---
 # 中文:
 
-## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info_en)
+## [概要说明](https://github.com/hotbitex/hotbit.io-api-docs/wiki/info)
 
 ## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/wiki/webapi)
 
