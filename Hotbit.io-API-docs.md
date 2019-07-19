@@ -16,7 +16,7 @@ HOTBIT接口是提供服务的基础，开发者在HOTBIT网站创建账号后�
 ##  [Rest API doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/rest_api.md)
 ---
 # English:
-## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/README_en.md)
+## [Info Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/readme_en.md)
 
 ## [Websocket API Doc](https://github.com/hotbitex/hotbit.io-api-docs/blob/master/websocket_api_en.md)
 
