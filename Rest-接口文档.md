@@ -828,6 +828,8 @@ Response:
 
 | 参数名 | 参数类型 | 描述 |
 | --- | --- | --- |
+| api_key | string | 用户API KEY |
+| sign | string | 用户签名值 |
 | market | string  | market名称，如：&quot;BTC/USDT&quot;,&quot;BCC/USDT&quot; |
 | offset | Integer  |偏移位置，如果设置为0，表示从最新一个订单开始算起，往之前时间的所有交易记录，总笔数不能大于limit；如果设置为1，表示从次新一个订单开始算起，往之前时间的所有满足条件订单记录，总数不能大于limit；以此类推..... |
 | limit | Integer   | 查询个数限制(limit <= 1000) |
@@ -836,7 +838,7 @@ Response:
 
 | url | body |
 | --- | --- |
-| https://api.hotbit.io/api/v1/user_deals | |
+| https://api.hotbit.io/api/v1/market.user_deals |api_key=5eae7322-6f92-873a-e9bc214fd61517ec&sign=FDCAFAF85A38970E4D84F6F286A2879E&market=ETH/BTC&offset=0&limit=100 |
 
 
 ### market.kline
